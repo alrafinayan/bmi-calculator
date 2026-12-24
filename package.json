@@ -1,0 +1,17 @@
+{
+  "name": "bmi-calculator",
+  "version": "1.0.0",
+  "description": "Body Mass Index calculator with WHO category and healthy weight range.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "bmi",
+    "health",
+    "calculator",
+    "javascript"
+  ],
+  "author": "Al Rafi Nayan",
+  "license": "MIT"
+}
